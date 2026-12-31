@@ -1,0 +1,106 @@
+[
+  {
+    "uid": "demo-11-1",
+    "entity": "IN-0001",
+    "at": "2026-12-28T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Engineering capacity and product mix",
+    "abstract": "The new engineering team will work on monitoring systems for energy and transport customers. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Riya Das",
+    "tags": [
+      "Technology",
+      "Capacity"
+    ]
+  },
+  {
+    "uid": "demo-11-2",
+    "entity": "IN-0002",
+    "at": "2026-12-27T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Generation capacity by site",
+    "abstract": "Trial operations have begun at the first of two planned sites in Gujarat. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Vikram Rao",
+    "tags": [
+      "Energy",
+      "Operations"
+    ]
+  },
+  {
+    "uid": "demo-11-3",
+    "entity": "IN-0003",
+    "at": "2026-12-26T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Digital services and operating costs",
+    "abstract": "The new portal brings invoices and payment records into one view. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Anu Sen",
+    "tags": [
+      "Finance",
+      "Capacity"
+    ]
+  },
+  {
+    "uid": "demo-11-4",
+    "entity": "IN-0004",
+    "at": "2026-12-25T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Battery platforms and fleet utilisation",
+    "abstract": "The pilot programme covers city buses and short-distance freight vehicles. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Riya Das",
+    "tags": [
+      "Automotive",
+      "Operations"
+    ]
+  },
+  {
+    "uid": "demo-11-5",
+    "entity": "IN-0005",
+    "at": "2026-12-24T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Recovery rates in materials processing",
+    "abstract": "A review of processing lines shows more room for recovered material. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Vikram Rao",
+    "tags": [
+      "Materials",
+      "Capacity"
+    ]
+  },
+  {
+    "uid": "demo-11-6",
+    "entity": "IN-0006",
+    "at": "2026-12-23T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Capacity by telecom region",
+    "abstract": "The operator has connected the first group of additional towers. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Anu Sen",
+    "tags": [
+      "Telecom",
+      "Operations"
+    ]
+  },
+  {
+    "uid": "demo-11-7",
+    "entity": "IN-0001",
+    "at": "2026-12-22T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Network diagnostics case study",
+    "abstract": "The trial adds remote diagnostics across a second group of sites. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Riya Das",
+    "tags": [
+      "Technology",
+      "Capacity"
+    ]
+  },
+  {
+    "uid": "demo-11-8",
+    "entity": "IN-0002",
+    "at": "2026-12-21T15:30:00+05:30",
+    "source": "Demo Research Desk",
+    "title": "Storage pilot methodology",
+    "abstract": "Researchers will compare grid demand at different times of day. This fictional briefing compares operating metrics, reported timelines and data gaps.",
+    "author": "Vikram Rao",
+    "tags": [
+      "Energy",
+      "Operations"
+    ]
+  }
+]

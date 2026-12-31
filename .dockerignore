@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!bloom_analyst_research/
+!bloom_analyst_research/**
+**/__pycache__/
+**/*.pyc
