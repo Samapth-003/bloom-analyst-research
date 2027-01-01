@@ -1,0 +1,18 @@
+{
+  "name": "bloom-analyst-research",
+  "version": "2.0.0",
+  "description": "A searchable library of research notes you wrote or may keep, by company, author and topic.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./import": "./src/import.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  }
+}
